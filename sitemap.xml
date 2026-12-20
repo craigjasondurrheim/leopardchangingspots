@@ -10,6 +10,11 @@
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
   </url>
+    <url>
+    <loc>https://www.leopardchangingspots.com/durrheim-coin.html</loc>
+    <priority>1.0</priority>
+    <changefreq>daily</changefreq>
+  </url>
   <url>
     <loc>https://www.leopardchangingspots.com/software.html</loc>
     <priority>0.8</priority>
